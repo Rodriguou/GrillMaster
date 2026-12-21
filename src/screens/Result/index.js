@@ -1,5 +1,6 @@
 import { useContext } from 'react'
-import { SafeAreaView, Text, ScrollView, View } from 'react-native'
+import { Text, ScrollView, View } from 'react-native'
+import { SafeAreaView } from 'react-native-safe-area-context'
 
 import Header from '../../components/Header'
 import ResultButton from '../../components/ResultButton'
